@@ -14,7 +14,7 @@ public class one_two_triangle_diff {
 	            //System.out.print("* ");
 	        int rowValue = r;
 	        int decRowValue = r-1;
-	        for(int c=1; c<=r ; c++){
+	        for(int c=1; c<=r-1 ; c++){
 	            System.out.print(decRowValue + " ");
 	            decRowValue--;
 	        }     
