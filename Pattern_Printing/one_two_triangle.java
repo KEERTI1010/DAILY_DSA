@@ -12,9 +12,13 @@ public class one_two_triangle {
 	        for(int c=1 ; c<=r ; c++){
 	            System.out.print(c + " ");
 	        }
-	        for(int c=1 ;c<=r-1 ;c++){
-	            System.out.print("* ");
-	        }
+	        //for(int c=1 ;c<=r-1 ;c++){
+	            //System.out.print("* ");
+	        for(int c=1; c<=r-1 ; c++){
+	            System.out.print(c + " ");
+	        }     
+	            //System.out.print("* ");
+	        //}
 	        System.out.println( );
 	    }
 	}
