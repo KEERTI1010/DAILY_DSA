@@ -6,5 +6,10 @@ public class basic3 {
         String str= "KKS";
 
         System.out.println("Length = "+str.length());
+        System.out.println(str.charAt(2));
     }
 }
+
+
+//3
+//S
