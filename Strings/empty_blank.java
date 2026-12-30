@@ -9,6 +9,11 @@ public class empty_blank {
     System.out.println(str.isBlank());
     System.out.println(name.isBlank());   
     System.out.println(name.length());
+
+    // trim = trims the leading space
+
+    name = name.trim();
+    System.out.println(name.length());
 	}
 }
 
@@ -20,5 +25,6 @@ true
 true
 false
 12
+3
 
 */
